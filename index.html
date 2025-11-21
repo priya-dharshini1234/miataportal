@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clinical Ultrasound – Home</title>
+<link rel="stylesheet" href="styles.css">
+
+<style>
+/* ---- Tab styling ---- */
+.tabs a {
+    padding: 10px 20px;
+    background: #eee;
+    margin-right: 5px;
+    text-decoration: none;
+    color: black;
+    border-radius: 4px;
+}
+
+.tabs a.active {
+    background: #003366;
+    color: white;
+}
+
+.tab-content {
+    display: none;
+    margin-top: 20px;
+}
+
+.tab-content.active {
+    display: block;
+}
+</style>
+
+</head>
+<body>
+
+<div class="top-nav">
+    <div class="logo">
+        <img src="miata.jpeg" alt="Logo">
+    </div>
+
+    <div class="menu">
+        <div class="dropdown">
+            <a href="study.html" class="dropbtn">Study ▾</a>
+            <div class="dropdown-content">
+                <a href="ug.html">Undergraduate</a>
+                <a href="pg.html">Postgraduate</a>
+                <a href="online.html">Online Courses</a>
+                <a href="short-courses.html">Short Courses</a>
+            </div>
+        </div>
+
+        <a href="student-services.html">Student Services</a>
+        <a href="research.html">Research & Innovation</a>
+        <a href="faculties.html">Our Faculties</a>
+        <a href="about.html">About</a>
+    </div>
+
+    <div class="right-links">
+        <a href="login.html">Login</a> 
+        <a href="#">Students</a>
+        <a href="#">Staff</a>
+        <a href="#">Alumni</a>
+        <a href="#">🔍</a>
+    </div>
+</div>
+
+<div class="sub-nav">
+    <a href="subjects.html">Subject areas</a>
+    <a href="courses.html">Courses A-Z</a>
+    <a href="apply.html">How to apply</a>
+    <a href="fees.html">Fees & Funding</a>
+    <a href="international.html">International</a>
+    <a href="experience.html">Student experience</a>
+    <a href="events.html">Postgraduate events</a>
+    <a href="offer-holders.html">Offer holders</a>
+    <a href="contact.html">Contact us</a>
+</div>
+
+<div class="content">
+    <h3>Postgraduate Taught</h3>
+    <h1>Clinical Ultrasound MSc / PGDip / PGCert</h1>
+    <hr>
+    <p> Choose any menu item to navigate.</p>
+
+    <!-- TAB BUTTONS -->
+    <div class="tabs">
+        <a href="#" class="tab-btn active" data-tab="overview">Overview</a>
+        <a href="#" class="tab-btn" data-tab="teaching">Teaching & Modules</a>
+        <a href="#" class="tab-btn" data-tab="entry">Entry requirements</a>
+        <a href="#" class="tab-btn" data-tab="fees">Fees</a>
+        <a href="#" class="tab-btn" data-tab="careers">Careers</a>
+    </div>
+</div>
+
+<!-- ================= TAB CONTENT SECTIONS ================ -->
+
+<!-- Overview -->
+<div id="overview" class="tab-content active">
+    <section class="overview-section">
+        <div class="overview-left">
+            <h2>Overview</h2>
+
+            <div class="video-box">
+                <img src="vimage.jpg" alt="Video thumbnail" />
+                <div class="play-button">▶</div>
+            </div>
+        </div>
+
+        <div class="key-info-box">
+            <h3>Key Information</h3>
+
+            <p><strong>Course type:</strong> Certificate</p>
+            <p><strong>Delivery mode:</strong> In person</p>
+            <p><strong>Study mode:</strong> Part time</p>
+            <p><strong>Duration:</strong> PG Cert 1 year, PG Dip 1 year (with 60 credits RPL), MSc 1 year (with 120 credits RPL)</p>
+            <p><strong>Application status:</strong> Closed</p>
+            <p><strong>Start date:</strong> September 2026</p>
+
+            <button class="register-btn">Register for mailing list</button>
+        </div>
+    </section>
+</div>
+
+<!-- Teaching -->
+<div id="teaching" class="tab-content">
+    <h2>Teaching & Modules</h2>
+    <p>Put your teaching and modules content here...</p>
+</div>
+
+<!-- Entry requirements -->
+<div id="entry" class="tab-content">
+    <h2>Entry Requirements</h2>
+    <p>Entry requirement details go here...</p>
+</div>
+
+<!-- Fees -->
+<div id="fees" class="tab-content">
+    <h2>Fees</h2>
+    <p>Fee details go here...</p>
+</div>
+
+<!-- Careers -->
+<div id="careers" class="tab-content">
+    <h2>Careers</h2>
+    <p>Career opportunities go here...</p>
+</div>
+
+<!-- JAVASCRIPT FOR TABS -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const tabs = document.querySelectorAll(".tab-btn");
+    const contents = document.querySelectorAll(".tab-content");
+
+    tabs.forEach(tab => {
+        tab.addEventListener("click", function(e){
+            e.preventDefault();
+
+            // Remove active classes
+            tabs.forEach(t => t.classList.remove("active"));
+            contents.forEach(c => c.classList.remove("active"));
+
+            // Add active to clicked
+            this.classList.add("active");
+            document.getElementById(this.dataset.tab).classList.add("active");
+        });
+    });
+
+});
+</script>
+<script src="script.js"></script>
+
+</body>
+</html>
